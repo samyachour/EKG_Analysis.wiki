@@ -4,7 +4,7 @@ The clinical members of our group determined the relevant features for Atrial Fi
 
 We defined a signal class that has one init function to create signal objects. This way we don't need to keep passing in the relevant attributes to all our feature extraction functions, we can just pass around a signal object (Hooray OOP!).
 
-`    
+
     def __init__(self,
                  name,
                  data,
@@ -34,4 +34,3 @@ We defined a signal class that has one init function to create signal objects. T
 
         self.RRintervals = wave.interval(self.RPeaks)
         self.RRbinsN = wave.interval_bin(self.RRintervals, rr_bin_range)
-`
