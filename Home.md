@@ -12,6 +12,6 @@
 * Feature Extraction
 * Statistical model
 * Physionet
- * Adding a feature
- * Testing our model
- * Submitting to physionet
+  * Adding a feature
+  * Testing our model
+  * Submitting to physionet
