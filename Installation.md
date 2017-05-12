@@ -12,3 +12,4 @@ Our repo has a few different requirements.
 | Scipy     | 0.19      |
 | Matplotlib     | 1.5.3      |
 | [Pywavelets](https://pywavelets.readthedocs.io)     | 0.5.2      |
+| [RPy2](https://github.com/samyachour/EKG_Analysis) | 2.8.4 |
