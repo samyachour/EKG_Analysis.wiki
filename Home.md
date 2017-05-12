@@ -4,6 +4,7 @@
 
 ## Project
 * Contributing
+* Installation
 * [License](https://github.com/samyachour/EKG_Analysis/wiki/License)
 
 ## Code
