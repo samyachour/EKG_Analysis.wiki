@@ -8,10 +8,7 @@ We defined a signal class that has one init function to create signal objects. T
     def __init__(self,
                  name,
                  data,
-                 rr_bin_range=(234.85163198115271, 276.41687146297062),
-                 p_height_range=(1.4044214049249117, 1.6578494444983445),
-                 pp_bin_range=(231.13977553262845, 280.31128124840563),
-                 pr_bin_range=(33.895661115441065, 52.440635275728425)
+                 rr_bin_range=(234.85163198115271, 276.41687146297062)
                 ):
         """
         Return a Signal object whose record name is *name*,
@@ -20,11 +17,8 @@ We defined a signal class that has one init function to create signal objects. T
         """
         self.name = name
         self.sampling_rate = 300. # 300 hz
-        self.sampleFreq = 1/300
 
-        # self.data = wave.discardNoise(data) # optimize this
         self.data = wave.filterSignalBios(data)
-        # self.data = data
 
         self.RPeaks = wave.getRPeaks(self.data, sampling_rate=self.sampling_rate)
         if np.mean([self.data[i] for i in self.RPeaks]) < 0: # signal is inverted
