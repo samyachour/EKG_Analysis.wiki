@@ -5,5 +5,10 @@ Our repo has a few different requirements.
 | Technology        | Version           |
 | -------------     |:-------------:|
 | Python          | 3.x |
-| R         | centered      |
-| zebra stripes     | are neat      |
+| R         | 3.x      |
+| Numpy     | 1.12      |
+| Pandas     | 0.19      |
+| [Biosppy](https://pypi.python.org/pypi/biosppy/0.4.0)     | 0.40      |
+| Scipy     | 0.19      |
+| Matplotlib     | 1.5.3      |
+| [Pywavelets](https://pywavelets.readthedocs.io)     | 0.5.2      |
