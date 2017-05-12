@@ -10,7 +10,7 @@
 ## Code
 * [Biomedical introduction](https://github.com/samyachour/EKG_Analysis/wiki/Biomedical-Introduction)
 * [Feature Extraction](https://github.com/samyachour/EKG_Analysis/wiki/Feature-Extraction)
-* [Statistical model](https://github.com/samyachour/EKG_Analysis/wiki/Statistical-Model) unfinished, @Andy @Alex need to fill this out
+* [Statistical model](https://github.com/samyachour/EKG_Analysis/wiki/Statistical-Model) **unfinished**, @Andy @Alex need to fill this out
 * Physionet
   * Adding a feature
   * Testing our model
