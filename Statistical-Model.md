@@ -1,0 +1,1 @@
+Andy and Alex can explain this part. They used R, RPy2, and multinomial logistic regression to create a model from the feature matrix.
