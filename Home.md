@@ -3,7 +3,7 @@
 [EKG_Analysis](https://github.com/samyachour/EKG_Analysis) is the project repository for the EKG Signal Processing group at [MI3](http://www.choc.org/medical-intelligence-and-innovation-institute/), a research arm of the Children's Hospital of Orange County. Our current goal is to maximize our score in Atrial Fibrillation dection in a dataset of 8000 records taken from the [2017 Physionet ECG Challenge](https://physionet.org/challenge/2017/).
 
 ## Project
-* Contributing
+* [Contributing](https://github.com/samyachour/EKG_Analysis/wiki/Contributing)
 * [Installation](https://github.com/samyachour/EKG_Analysis/wiki/Installation)
 * [License](https://github.com/samyachour/EKG_Analysis/wiki/License)
 
