@@ -8,6 +8,7 @@
 * [License](https://github.com/samyachour/EKG_Analysis/wiki/License)
 
 ## Code
+* Biomedical introduction
 * Feature Extraction
 * Statistical model
 * Physionet
