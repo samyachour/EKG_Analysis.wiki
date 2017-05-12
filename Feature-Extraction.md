@@ -1,6 +1,6 @@
 The clinical members of our group determined the relevant features for Atrial Fibrillation: R Peaks and P Waves. The rest of the features can be derived from this information.
 
-![Signal_W/_Features](http://imgur.com/a/FBUwo)
+![Signal_W/_Features](http://i.imgur.com/LhOrWF9.png)
 
 You'll see we also were able to derive the q-s valleys and T wave, but for the purposes of our current model we ignore them. The old feature extraction that found them is in [misc/waveOld.py](https://github.com/samyachour/EKG_Analysis/blob/master/misc/waveOld.py).
 
