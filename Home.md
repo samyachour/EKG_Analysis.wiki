@@ -11,7 +11,4 @@
 * [Biomedical introduction](https://github.com/samyachour/EKG_Analysis/wiki/Biomedical-Introduction)
 * [Feature Extraction](https://github.com/samyachour/EKG_Analysis/wiki/Feature-Extraction) **unfinished**, @Andy needs to explain residuals
 * [Statistical model](https://github.com/samyachour/EKG_Analysis/wiki/Statistical-Model) **unfinished**, @Andy @Alex need to fill this out
-* Administrative
-  * Adding a feature
-  * Testing our model
-  * Submitting to physionet
+* [Adding a feature/Testing with our model](https://github.com/samyachour/EKG_Analysis/wiki/Adding-a-feature)
