@@ -43,5 +43,5 @@ When you add a feature to the getFeatures(), you need to re run this function to
 
 You'll see that when we want to run our [feature_extract()](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L235) we call the getFeaturesHardcoded() function which uses the csv instead of initializing a new signal object for every record.
 
-### Done
+## You're Done!
 Do these 3 things and you're good to go!
