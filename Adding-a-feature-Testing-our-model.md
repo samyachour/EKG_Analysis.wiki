@@ -2,13 +2,6 @@
 
 We made it as easy as possible to add features to the model, nevertheless there's still some work to do.
 
-"""
-When adding features:
-    -add a signal class attributes
-    -add a new 'features.append(newFeature)' line to getFeatures()
-    -re run saveSignalFeatures() to make a new harcoded_features.csv
-"""
-
 ## The Signal Class
 
 As is explained in [Feature Extraction](https://github.com/samyachour/EKG_Analysis/wiki/Feature-Extraction), we initialize signal objects to pass into functions.
