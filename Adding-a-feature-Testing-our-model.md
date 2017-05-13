@@ -1,3 +1,5 @@
+# Adding a feature
+
 We made it as easy as possible to add features to the model, nevertheless there's still some work to do.
 
 """
@@ -45,3 +47,5 @@ You'll see that when we want to run our [feature_extract()](https://github.com/s
 
 ## You're Done!
 Do these 3 things and you're good to go!
+
+# Testing our model
