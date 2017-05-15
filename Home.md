@@ -9,7 +9,7 @@
 
 ## Code
 * [Biomedical introduction](https://github.com/samyachour/EKG_Analysis/wiki/Biomedical-Introduction)
-* [Feature Extraction](https://github.com/samyachour/EKG_Analysis/wiki/Feature-Extraction) **unfinished**, @Andy needs to explain residuals
+* [Feature Extraction](https://github.com/samyachour/EKG_Analysis/wiki/Feature-Extraction)
 * [Statistical model](https://github.com/samyachour/EKG_Analysis/wiki/Statistical-Model) **unfinished**, @Andy @Alex need to fill this out
 * [Adding a feature or Testing with our model](https://github.com/samyachour/EKG_Analysis/wiki/Adding-a-feature-or-Testing-our-model) **unfinished**, @Andy and @Alex need to add instructions about running the R model code.
 * EKG Digitization **unfinished** not sure if @Arjun or @Andrew want to add documentation on this
