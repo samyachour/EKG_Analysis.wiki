@@ -45,7 +45,13 @@ The bin edges are dervied from partitioned training data-specifically the normal
 
 ### Residuals
 
-@Andy will explain this
+The residuals are calculated by taking the difference between the original signal and the signal rebuilt from the wavelet coefficients eliminating D1 where most of the high frequency noise are contained. 
+
+The residual feature is useful to identify the noisy signals that usually have high frequency noise.
+
+### Summary Statistics of the Wavelet Coefficients
+
+The wavelet coefficients are extracted by taking 5 levels of wavelet decomposition on the signal using the 'Sym5' wavelet. The summary statistics are then calculated for all level of the wavelet coefficients. These summary statistics include maximum, minimum, mean, standard deviation, variance, the mean of the square and the mean of the absolute value.
 
 ### Baseline
 
