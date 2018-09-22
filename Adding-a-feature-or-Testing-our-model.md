@@ -46,6 +46,6 @@ Do these 3 things and you're good to go!
 For the time being, this procedure uses scikit-learn to create an svm model, and pca to narrow down the feature space. This all happens in python, though @Alex and @Andy are working on automating the testing of the R based multinomial logistic regression.
 
 The steps are pretty simple:
-1. Run the [feature extract function](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L278), this will create a feature_matrices pickle object for the model to use
-2. Run the [model function](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L336), this will create a pickle object of the pca and svm models.
-3. Comment out the lines you wrote to run the previous functions ([1](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L278),[2](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L336)), and go to [Score.py](https://github.com/samyachour/EKG_Analysis/blob/master/score.py) and just run the file. It'll take a minute, but eventually it will score the results of the new model with your newly implemented feature.
+1. Run the [feature extract function](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L293), this will create a feature_matrices pickle object for the model to use
+2. Run the [model function](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L338), this will create a pickle object of the pca and svm models.
+3. Comment out the lines you wrote to run the previous functions ([1](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L278),[2](https://github.com/samyachour/EKG_Analysis/blob/master/model.py#L338)), and go to [Score.py](https://github.com/samyachour/EKG_Analysis/blob/master/score.py) and just run the file. It'll take a minute, but eventually it will score the results of the new model with your newly implemented feature.
